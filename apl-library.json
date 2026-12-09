@@ -1,20 +1,20 @@
 {
-  "name": "restate_saga",
-  "package": "restate-saga",
-  "version": "1.0.0",
-  "title": "مكتبة restate_saga — مكتبة restate_saga للغة APL للغة APL",
-  "description": "مكتبة restate_saga للغة APL. كلمات عربية للغة APL تلف حزمة restate_saga.",
-  "entry": "restate_saga_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "restate-saga"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "restate_saga"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-restate_saga"
+ "name": "restate_saga",
+ "package": "restate-saga",
+ "version": "1.0.0",
+ "title": "مكتبة restate_saga للغة APL",
+ "description": "مكتبة restate_saga للغة APL. كلمات عربية للغة APL تلف حزمة restate_saga.",
+ "entry": "restate_saga_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "restate-saga"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "restate_saga"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-restate_saga"
 }
